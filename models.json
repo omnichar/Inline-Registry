@@ -939,6 +939,74 @@
       "updated": "2026-11-26",
       "precision": "",
       "group": "flux2-vae-small"
+    },
+    {
+      "id": "flux-2-klein-base-9b",
+      "label": "Klein 9B Base (for LoRA training, non-commercial licence)",
+      "filename": "flux-2-klein-base-9b.safetensors",
+      "category": "diffusion_models",
+      "source": {
+        "kind": "hf_file",
+        "repo": "black-forest-labs/FLUX.2-klein-base-9B",
+        "path": "flux-2-klein-base-9b.safetensors"
+      },
+      "verified": true,
+      "optional": true,
+      "size_bytes": 18157185168,
+      "updated": "2026-12-04",
+      "precision": "",
+      "group": "flux-2-klein-base-9b"
+    },
+    {
+      "id": "flux1-dev",
+      "label": "FLUX.1 dev (for LoRA training, non-commercial licence)",
+      "filename": "flux1-dev.safetensors",
+      "category": "diffusion_models",
+      "source": {
+        "kind": "hf_file",
+        "repo": "black-forest-labs/FLUX.1-dev",
+        "path": "flux1-dev.safetensors"
+      },
+      "verified": true,
+      "optional": true,
+      "size_bytes": 23802932552,
+      "updated": "2026-12-04",
+      "precision": "",
+      "group": "flux1-dev"
+    },
+    {
+      "id": "t5xxl-fp16",
+      "label": "T5-XXL text encoder (for FLUX.1)",
+      "filename": "t5xxl_fp16.safetensors",
+      "category": "text_encoders",
+      "source": {
+        "kind": "hf_file",
+        "repo": "comfyanonymous/flux_text_encoders",
+        "path": "t5xxl_fp16.safetensors"
+      },
+      "verified": true,
+      "optional": true,
+      "size_bytes": 9787841024,
+      "updated": "2026-12-04",
+      "precision": "fp16",
+      "group": "t5xxl-fp16"
+    },
+    {
+      "id": "clip-l",
+      "label": "CLIP-L text encoder (for FLUX.1)",
+      "filename": "clip_l.safetensors",
+      "category": "text_encoders",
+      "source": {
+        "kind": "hf_file",
+        "repo": "comfyanonymous/flux_text_encoders",
+        "path": "clip_l.safetensors"
+      },
+      "verified": true,
+      "optional": true,
+      "size_bytes": 246144152,
+      "updated": "2026-12-04",
+      "precision": "",
+      "group": "clip-l"
     }
   ]
 }
