@@ -890,6 +890,74 @@
       "group": "moss-image-sft"
     },
     {
+      "id": "ideogram-4-6-int8-convrot",
+      "label": "Ideogram 4.6 dev, int8 (9.6 GB)",
+      "filename": "ideogram_4.6_int8_convrot.safetensors",
+      "category": "diffusion_models",
+      "source": {
+        "kind": "hf_file",
+        "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "path": "diffusion_models/ideogram_4.6_int8_convrot.safetensors"
+      },
+      "verified": true,
+      "optional": false,
+      "size_bytes": 9588217306,
+      "updated": "2026-12-10",
+      "precision": "int8_convrot",
+      "group": "ideogram-4-6"
+    },
+    {
+      "id": "ideogram-4-6-bf16",
+      "label": "Ideogram 4.6 dev, bf16 (18.6 GB, for training)",
+      "filename": "ideogram_4.6_bf16.safetensors",
+      "category": "diffusion_models",
+      "source": {
+        "kind": "hf_file",
+        "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "path": "diffusion_models/ideogram_4.6_bf16.safetensors"
+      },
+      "verified": true,
+      "optional": true,
+      "size_bytes": 18563372656,
+      "updated": "2026-12-10",
+      "precision": "bf16",
+      "group": "ideogram-4-6"
+    },
+    {
+      "id": "qwen3vl-8b-int8-convrot",
+      "label": "Text encoder (Qwen3-VL 8B, int8)",
+      "filename": "qwen3vl_8b_int8_convrot.safetensors",
+      "category": "text_encoders",
+      "source": {
+        "kind": "hf_file",
+        "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "path": "text_encoders/qwen3vl_8b_int8_convrot.safetensors"
+      },
+      "verified": true,
+      "optional": false,
+      "size_bytes": 9350798360,
+      "updated": "2026-12-10",
+      "precision": "int8_convrot",
+      "group": "qwen3vl-8b"
+    },
+    {
+      "id": "qwen3vl-8b-bf16",
+      "label": "Text encoder (Qwen3-VL 8B, bf16)",
+      "filename": "qwen3vl_8b_bf16.safetensors",
+      "category": "text_encoders",
+      "source": {
+        "kind": "hf_file",
+        "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "path": "text_encoders/qwen3vl_8b_bf16.safetensors"
+      },
+      "verified": true,
+      "optional": true,
+      "size_bytes": 17534334616,
+      "updated": "2026-12-10",
+      "precision": "bf16",
+      "group": "qwen3vl-8b"
+    },
+    {
       "id": "qwen3-5-9b-int8-convrot",
       "label": "Text encoder, Qwen3.5-9B int8 (9.7 GB)",
       "filename": "qwen3.5_9b_int8_convrot.safetensors",
